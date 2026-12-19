@@ -1,6 +1,6 @@
 # Hi, I'm Shelly 👋
 
-<img align="left" align="center" src="assets/jellyqda-avatar.svg" width="140" />
+<img align="left" align="center" src="assets/jellyqda-avatar.svg" width="142" />
 
     🏳️‍🌈 I'm Shelly from Berlin — queer, trans & non-binary
     💻 I enjoy free open source software and the culture behind it
