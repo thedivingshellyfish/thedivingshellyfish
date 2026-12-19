@@ -16,10 +16,13 @@
 
 ## What I'm thinking about right now
 
-**The red thread: software that belongs to people.** Commons (Allmende), media education,
-practical research — who is this software actually for? AI lowers the thresholds for building
-low-threshold tools, but the harder question is sustainable maintaining over years.
-So: good craftsmanship + an ethical stance for AI-built free open source software.
+**software that belongs to people.**
+
+I care about the **commons (Allmende)** — things we build and maintain together. I work in **media education** and study **practical research**, so I keep asking: who is this software actually for, and does it fit their real life?
+
+**AI lowers the thresholds** for exactly that: one person can now build low-threshold tools that used to need a whole team. But the harder question is what comes after the demo — **sustainable maintaining** of free open source projects over years, not weeks.
+
+So I hold two things together: **good craftsmanship** for AI-built free open source software (readable, tested, honest), and an **ethical stance** (transparent about AI use, data stays local). That's why Glass Box and ClearFOSS exist — and why jellyqda is built the way it is.
 
 ---
 
