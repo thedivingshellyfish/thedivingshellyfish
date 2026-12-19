@@ -44,6 +44,7 @@
 <g transform="translate(250 102)">
   <g opacity=".95"><rect x="0" y="0" width="14" height="4" fill="#e40303"/><rect x="14" y="0" width="14" height="4" fill="#ff8c00"/><rect x="28" y="0" width="14" height="4" fill="#ffed00"/><rect x="42" y="0" width="14" height="4" fill="#008026"/><rect x="56" y="0" width="14" height="4" fill="#24408e"/><rect x="70" y="0" width="14" height="4" fill="#732982"/></g>
   <g transform="translate(92 0)"><rect x="0" y="0" width="14" height="4" fill="#5bcefa"/><rect x="14" y="0" width="14" height="4" fill="#f5a9b8"/><rect x="28" y="0" width="14" height="4" fill="#ffffff"/><rect x="42" y="0" width="14" height="4" fill="#f5a9b8"/><rect x="56" y="0" width="14" height="4" fill="#5bcefa"/><rect x="0" y="0" width="70" height="4" fill="none" stroke="#3d444d" stroke-width=".6"/></g>
+  <g transform="translate(170 0)"><rect x="0" y="0" width="14" height="4" fill="#fcf434"/><rect x="14" y="0" width="14" height="4" fill="#ffffff"/><rect x="28" y="0" width="14" height="4" fill="#9c59d1"/><rect x="42" y="0" width="14" height="4" fill="#2c2c2c"/><rect x="0" y="0" width="56" height="4" fill="none" stroke="#3d444d" stroke-width=".6"/></g>
 </g>
 <text x="248" y="138" font-size="16" fill="#9198a1">Free open source software · the commons (Allmende) · media education</text>
 <text x="248" y="160" font-size="16" fill="#9198a1">and practical research — with R, LaTeX and a lot of curiosity.</text>
