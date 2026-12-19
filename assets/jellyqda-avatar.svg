@@ -23,8 +23,8 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="6.4916667"
-     inkscape:cx="57.381258"
-     inkscape:cy="60.770218"
+     inkscape:cx="57.689345"
+     inkscape:cy="61.232349"
      inkscape:window-width="1920"
      inkscape:window-height="1011"
      inkscape:window-x="0"
@@ -45,10 +45,11 @@
      fill="#8250df"
      id="path4" />
   <path
-     d="m 38,64 c 0,12 -6,16 -6,24 M 52,65 c 0,12 4,16 0,27 m 8,-27 v 27 m 8,-27 c 0,12 -4,16 0,27 M 82,64 c 0,12 6,16 6,24"
+     d="m 38,64 c 0,12 -6,16 -6,24 M 52,65 c 0,12 4,16 0,27 M 68,65 c 0,12 -4,16 0,27 M 82,64 c 0,12 6,16 6,24"
      stroke="#8250df"
      stroke-width="6"
      stroke-linecap="round"
      fill="none"
-     id="path6" />
+     id="path6"
+     sodipodi:nodetypes="cccccccc" />
 </svg>
