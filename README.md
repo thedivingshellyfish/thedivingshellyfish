@@ -1,51 +1,83 @@
-# Hi, I'm Shelly 👋
+<!-- Graphics in assets/readme/ are generated: edit tools/build-assets.mjs, then run `node tools/build-assets.mjs`. -->
 
-<img align="left" align="center" src="assets/jellyqda-avatar.svg" width="142" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/header-dark.svg">
+    <img src="assets/readme/header-light.svg" width="100%" alt="Hi, I'm Shelly — free open source software, the commons, media education and practical research. Berlin. Queer, trans and non-binary.">
+  </picture>
+</p>
 
-    🏳️‍🌈 I'm Shelly from Berlin — queer, trans & non-binary
-    💻 I enjoy free open source software and the culture behind it
-    🌍 I care about the commons (Allmende) and work in media education
-    🎓 M.A. Practical Research in Social Work and Early Education
-    📊 I love R, LaTeX and science/research — growing, learning, getting really good 🌱
+<p align="center">
+  <a href="https://mastodon.social/@thedivingshellyfish"><img src="assets/readme/social-mastodon.svg" height="32" alt="Mastodon"></a>&nbsp;
+  <a href="https://bsky.app/profile/heyshelly.bsky.social"><img src="assets/readme/social-bluesky.svg" height="32" alt="Bluesky"></a>&nbsp;
+  <a href="https://orcid.org/0009-0007-8371-9465"><img src="assets/readme/social-orcid.svg" height="32" alt="ORCID"></a>&nbsp;
+  <a href="mailto:jellyqda@systemli.org"><img src="assets/readme/social-email.svg" height="32" alt="Email: jellyqda@systemli.org"></a>
+</p>
 
-<a href="https://mastodon.social/@thedivingshellyfish"><img src="assets/mastodon.svg" width="18" /></a> Mastodon - <a href="https://bsky.app/profile/heyshelly.bsky.social"><img src="assets/bluesky.svg" width="18" /></a> Bluesky - <a href="https://orcid.org/0009-0007-8371-9465"><img src="assets/orcid.svg" width="18" /></a> ORCID
+## 🧵 What I'm thinking about right now
 
-✉️ jellyqda@systemli.org
+> [!TIP]
+> **The red thread: software that belongs to people.**
 
----
+I care about the **commons (Allmende)**: things we build and maintain together. I work in **media education** and study **practical research**, so I keep asking: *who is this software actually for, and does it fit their real life?*
 
-## What I'm thinking about right now
+**AI lowers the thresholds** for exactly that. One person can now build low-threshold tools that used to need a whole team. The harder question is what comes after the demo: **maintaining** free open source projects **sustainably**, over years rather than weeks.
 
-**software that belongs to people.**
+So I hold two things together:
 
-I care about the **commons (Allmende)** — things we build and maintain together. I work in **media education** and study **practical research**, so I keep asking: who is this software actually for, and does it fit their real life?
+- 🛠️ **Good craftsmanship** for AI-built free software: readable, tested, honest
+- 🤝 **An ethical stance**: open about AI use, and data stays local
 
-**AI lowers the thresholds** for exactly that: one person can now build low-threshold tools that used to need a whole team. But the harder question is what comes after the demo — **sustainable maintaining** of free open source projects over years, not weeks.
+That's why Glass Box and ClearFOSS exist, and why jellyqda is built the way it is.
 
-So I hold two things together: **good craftsmanship** for AI-built free open source software (readable, tested, honest), and an **ethical stance** (transparent about AI use, data stays local). That's why Glass Box and ClearFOSS exist — and why jellyqda is built the way it is.
+## 💜 Projects close to my heart
 
----
+<p>
+  <a href="https://thedivingshellyfish.github.io/glassbox/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glassbox-dark.svg">
+      <img src="assets/readme/glassbox-light.svg" width="49%" alt="Glass Box (transparency): open criteria for software built with generative AI. Open code, public history, honest AI disclosure. Three levels: Maxim, Plus, Excellent.">
+    </picture>
+  </a>
+  <a href="https://thedivingshellyfish.github.io/clearfoss/de/index.html">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/clearfoss-dark.svg">
+      <img src="assets/readme/clearfoss-light.svg" width="49%" alt="ClearFOSS (readability): eight criteria for readable code in free software, usable as guidelines, as a system prompt and as a repo check.">
+    </picture>
+  </a>
+</p>
 
-## Projects close to my heart
+<sub>Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does.</sub>
 
- <img src="assets/glassbox.svg" width="28" /> **[Glass Box](https://thedivingshellyfish.github.io/glassbox/)** — transparency: open criteria for software built with generative AI (Maxim → Plus → Excellent)
+## 🪼 Research software I maintain
 
-<img src="assets/clearfoss.svg" width="28" /> **[ClearFOSS](https://thedivingshellyfish.github.io/clearfoss/de/index.html)** — readability: eight criteria for readable code in free software
+<a href="https://github.com/thedivingshellyfish/jellyqda">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/jellyqda-dark.svg">
+    <img src="assets/readme/jellyqda-light.svg" width="100%" alt="jellyqda: qualitative data analysis in R and RStudio. Free, fully offline, MIT licensed. Coding, memos, Mayring summaries, intercoder reliability, REFI-QDA import and export, audit trail. Built with AI, openly documented, never used to analyse data.">
+  </picture>
+</a>
 
----
+<p align="center">
+  ▶&nbsp;<a href="https://thedivingshellyfish.github.io/jellyqda-demo/"><b>Live demo</b></a> &nbsp;·&nbsp;
+  📦&nbsp;<a href="https://thedivingshellyfish.r-universe.dev/jellyqda">r-universe</a> &nbsp;·&nbsp;
+  ⏳&nbsp;CRAN under review &nbsp;·&nbsp;
+  🏷️&nbsp;<a href="https://doi.org/10.5281/zenodo.24657122">DOI</a> &nbsp;·&nbsp;
+  🌐&nbsp;<a href="https://thedivingshellyfish.github.io/jellyqda/">Website (DE/EN)</a>
+</p>
 
-## Research software I maintain
+## 🧰 Toolbox
 
-### <img src="assets/jellyqda.svg" width="24" /> [jellyqda](https://github.com/thedivingshellyfish/jellyqda)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/toolbox-dark.svg">
+  <img src="assets/readme/toolbox-light.svg" width="100%" alt="Toolbox: R, LaTeX, Markdown, Git, Hugo, SQLite">
+</picture>
 
-QDA in **R & RStudio — free, fully offline, MIT**. Coding, memos, Mayring summaries,
-intercoder reliability, REFI-QDA (.qdpx), undo. Built with AI, openly documented —
-never used to analyse data.
+<br>
 
-▶ [live demo](https://thedivingshellyfish.github.io/jellyqda-demo/) · 📦 [r-universe](https://thedivingshellyfish.r-universe.dev/jellyqda) · ⏳ CRAN under review · 🏷️ [DOI](https://doi.org/10.5281/zenodo.24657122)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/footer-dark.svg">
+  <img src="assets/readme/footer-light.svg" width="100%" alt="">
+</picture>
 
----
-
-## Toolbox
-
-<img src="assets/r.svg" width="50" /> <img src="assets/latex.svg" width="50" /> <img src="assets/markdown.svg" width="50" /> <img src="assets/git.svg" width="50" /> <img src="assets/hugo.svg" width="50" /> <img src="assets/sqlite.svg" width="50" />
+<p align="center"><sub>🪼 built with care · free and open source, like the software I love ✨</sub></p>

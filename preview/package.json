@@ -1,0 +1,15 @@
+{
+  "name": "profile-readme-preview",
+  "private": true,
+  "type": "module",
+  "description": "Renders ../README.md the way GitHub shows it on a profile page.",
+  "scripts": {
+    "build": "node ../tools/build-assets.mjs && node render.mjs",
+    "serve": "node render.mjs && npx --yes http-server .. -p 8080 -c-1 -o /preview/"
+  },
+  "dependencies": {
+    "github-markdown-css": "5.9.0",
+    "markdown-it": "14.1.0",
+    "sanitize-html": "2.14.0"
+  }
+}

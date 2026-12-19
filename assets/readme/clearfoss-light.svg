@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="ClearFOSS — readability: Eight criteria for readable code in free software. Usable as guidelines, as a system prompt and as a repo check.">
+<title>ClearFOSS — readability: Eight criteria for readable code in free software. Usable as guidelines, as a system prompt and as a repo check.</title>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+  <radialGradient id="cfA" cx="12%" cy="20%" r="70%">
+    <stop offset="0" stop-color="#8250df" stop-opacity="0.16000000000000003"/>
+    <stop offset="1" stop-color="#8250df" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cfB" cx="95%" cy="100%" r="65%">
+    <stop offset="0" stop-color="#0969da" stop-opacity="0.13"/>
+    <stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect x=".5" y=".5" width="409" height="149" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x=".5" y=".5" width="409" height="149" rx="14" fill="url(#cfA)"/>
+<rect x=".5" y=".5" width="409" height="149" rx="14" fill="url(#cfB)"/>
+<g transform="translate(24 22)"><circle cx="14.5" cy="14.5" r="8.5" fill="none" stroke="#0969da" stroke-width="2.6"/><path d="M20.8 20.8 29 29" stroke="#0969da" stroke-width="3.2" stroke-linecap="round"/></g>
+<text x="70" y="46" font-size="20" font-weight="700" fill="#1f2328">ClearFOSS</text>
+<g transform="translate(296 28)"><g transform="translate(0 0)">
+  <rect width="90" height="23" rx="11.5" fill="#ffffff" stroke="#0969da" stroke-opacity="0.55"/>
+  <text x="45" y="15.46" text-anchor="middle" font-size="11" font-weight="500" fill="#0969da">readability</text>
+</g></g>
+<text x="24" y="86" font-size="14" fill="#59636e">Eight criteria for readable code in free software.</text>
+<text x="24" y="107" font-size="14" fill="#59636e">Usable as guidelines, as a system prompt</text>
+<text x="24" y="128" font-size="14" fill="#59636e">and as a repo check.</text>
+</svg>
