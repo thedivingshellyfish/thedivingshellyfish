@@ -17,7 +17,7 @@
 ## 🧵 What I'm thinking about right now
 
 > [!TIP]
-> **The red thread: software that belongs to people.**
+> **Software that belongs to people.**
 
 I care about the **commons (Allmende)**: things we build and maintain together. I work in **media education** and study **practical research**, so I keep asking: *who is this software actually for, and does it fit their real life?*
 
