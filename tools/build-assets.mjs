@@ -130,6 +130,7 @@ function header(t) {
   // pride + trans stripes, small and quiet
   const pride = ["#e40303", "#ff8c00", "#ffed00", "#008026", "#24408e", "#732982"];
   const trans = ["#5bcefa", "#f5a9b8", "#ffffff", "#f5a9b8", "#5bcefa"];
+  const nonbinary = ["#fcf434", "#ffffff", "#9c59d1", "#2c2c2c"];
   const stripe = (colors, x0, w) =>
     colors.map((c, i) => `<rect x="${x0 + i * w}" y="0" width="${w}" height="4" fill="${c}"/>`).join("");
 
@@ -143,6 +144,7 @@ ${bubbles}
 <g transform="translate(250 102)">
   <g opacity=".95">${stripe(pride, 0, 14)}</g>
   <g transform="translate(92 0)">${stripe(trans, 0, 14)}<rect x="0" y="0" width="70" height="4" fill="none" stroke="${t.border}" stroke-width=".6"/></g>
+  <g transform="translate(170 0)">${stripe(nonbinary, 0, 14)}<rect x="0" y="0" width="56" height="4" fill="none" stroke="${t.border}" stroke-width=".6"/></g>
 </g>
 <text x="248" y="138" font-size="16" fill="${t.muted}">Free open source software · the commons (Allmende) · media education</text>
 <text x="248" y="160" font-size="16" fill="${t.muted}">and practical research — with R, LaTeX and a lot of curiosity.</text>
