@@ -28,7 +28,7 @@ So I hold two things together:
 - 🛠️ **Good craftsmanship** for AI-built free software: readable, tested, honest
 - 🤝 **An ethical stance**: open about AI use, and data stays local
 
-That's why Glass Box and ClearFOSS exist, and why jellyqda is built the way it is.
+That's why Glass Box, ClearFOSS and ValidFOSS exist, and why jellyqda is built the way it is.
 
 ## 💜 Projects close to my heart
 
@@ -36,18 +36,24 @@ That's why Glass Box and ClearFOSS exist, and why jellyqda is built the way it i
   <a href="https://thedivingshellyfish.github.io/glassbox/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glassbox-dark.svg">
-      <img src="assets/readme/glassbox-light.svg" width="49%" alt="Glass Box (transparency): open criteria for software built with generative AI. Open code, public history, honest AI disclosure. Three levels: Maxim, Plus, Excellent.">
+      <img src="assets/readme/glassbox-light.svg" width="32%" alt="Glass Box (transparency): Can I look inside? Open code, public history, honest AI disclosure. Three levels: Maxim, Plus, Excellent.">
     </picture>
   </a>
   <a href="https://thedivingshellyfish.github.io/clearfoss/de/index.html">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/clearfoss-dark.svg">
-      <img src="assets/readme/clearfoss-light.svg" width="49%" alt="ClearFOSS (readability): eight criteria for readable code in free software, usable as guidelines, as a system prompt and as a repo check.">
+      <img src="assets/readme/clearfoss-light.svg" width="32%" alt="ClearFOSS (readability): Can I understand what I see? Eight criteria for readable code in free software, usable as guidelines, as an AI system prompt and as a repo check.">
+    </picture>
+  </a>
+  <a href="https://thedivingshellyfish.github.io/validfoss/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/validfoss-dark.svg">
+      <img src="assets/readme/validfoss-light.svg" width="32%" alt="ValidFOSS (validity): Can I rely on it, now and later? Seven criteria for checkable code: sources, tests and a human who reviews AI changes.">
     </picture>
   </a>
 </p>
 
-<sub>Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does.</sub>
+<sub>Three sister projects, one question each about free software built with AI. Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a> · <a href="https://github.com/thedivingshellyfish/validfoss">validfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does.</sub>
 
 ## 📑 Research software I maintain
 

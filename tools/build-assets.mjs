@@ -68,6 +68,8 @@ function jellyfish(color, { animated = false } = {}) {
 
 const ICONS = {
   glassbox: (c) => `<path d="M17 3.5 29.5 10.5v13L17 30.5 4.5 23.5v-13L17 3.5z" fill="none" stroke="${c}" stroke-width="2.4" stroke-linejoin="round"/><path d="M4.5 10.5 17 17.5l12.5-7M17 17.5v13" fill="none" stroke="${c}" stroke-width="2.4" stroke-linejoin="round"/>`,
+  // The ValidFOSS quill, from its logo (drawn in a 64 px box, scaled to 34 px).
+  validfoss: (c) => `<g transform="scale(0.53)"><g transform="translate(-5.55 -12.73) scale(0.3339)" fill="${c}"><path d="M31.4 195.4C90.4 55 175.7 48.3 192.7 50.3c17 2.1-56.4 23-31.4 21.4 24.9-1.5-41.3 21.3-27.2 23.7 32.4 5.4-4.2 3.5-46 37.7-41.7 34.2-64.7 81.2-56.7 62.2z"/><path d="M86.9 197.6c13-12.5 57.8-20 89.2-22.6 0 0-38.1-17-69.1-6.9-31 10-28.9 47.1-77.3 33.8 43.4 31.7 44.2 8.2 57.3-4.3z"/><circle cx="192" cy="168" r="11"/></g></g>`,
   clearfoss: (c) => `<circle cx="14.5" cy="14.5" r="8.5" fill="none" stroke="${c}" stroke-width="2.6"/><path d="M20.8 20.8 29 29" stroke="${c}" stroke-width="3.2" stroke-linecap="round"/>`,
 };
 
@@ -165,26 +167,38 @@ ${pillRow(248, 180, [
 
 // ── Project cards ────────────────────────────────────────────────────────────
 
-function projectCard(t, { id, title, tag, color, icon, lines }) {
-  const W = 410, H = 150;
+// Three cards sit side by side in the README (width 32% each), so a card is narrow:
+// icon and title on top, the tag below the title, then the project's question and
+// three short lines.
+function projectCard(t, { id, title, tag, color, icon, question, lines }) {
+  const W = 280, H = 196;
   const c = t[color];
-  const tagPill = pill(0, 0, tag, c, t, { size: 11 });
+  const tagPill = pill(62, 52, tag, c, t, { size: 11 });
   const body = `${card(W, H, id, t)}
-<g transform="translate(24 22)">${ICONS[icon](c)}</g>
-<text x="70" y="46" font-size="20" font-weight="700" fill="${t.text}">${escapeXml(title)}</text>
-<g transform="translate(${W - 24 - tagPill.width} 28)">${tagPill.svg}</g>
-${lines.map((l, i) => `<text x="24" y="${86 + i * 21}" font-size="14" fill="${t.muted}">${escapeXml(l)}</text>`).join("\n")}`;
-  return svg(W, H, `${title} — ${tag}: ${lines.join(" ")}`, body);
+<g transform="translate(20 20)">${ICONS[icon](c)}</g>
+<text x="62" y="40" font-size="19" font-weight="700" fill="${t.text}">${escapeXml(title)}</text>
+${tagPill.svg}
+<text x="20" y="112" font-size="13.5" font-weight="600" fill="${c}">${escapeXml(question)}</text>
+${lines.map((l, i) => `<text x="20" y="${138 + i * 19}" font-size="13" fill="${t.muted}">${escapeXml(l)}</text>`).join("\n")}`;
+  return svg(W, H, `${title} — ${tag}. ${question} ${lines.join(" ")}`, body);
 }
 
+// The three sister projects, one question each about free software built with AI.
 const PROJECTS = [
   {
     file: "glassbox", id: "gb", title: "Glass Box", tag: "transparency", color: "purple", icon: "glassbox",
-    lines: ["Open criteria for software built with generative AI:", "open code, public history, honest AI disclosure.", "Maxim → Plus → Excellent."],
+    question: "Can I look inside?",
+    lines: ["Open code, public history,", "honest AI disclosure.", "Maxim → Plus → Excellent."],
   },
   {
     file: "clearfoss", id: "cf", title: "ClearFOSS", tag: "readability", color: "blue", icon: "clearfoss",
-    lines: ["Eight criteria for readable code in free software.", "Usable as guidelines, as a system prompt", "and as a repo check."],
+    question: "Can I understand what I see?",
+    lines: ["Eight criteria for readable code:", "guidelines, AI system prompt", "and a repo check."],
+  },
+  {
+    file: "validfoss", id: "vf", title: "ValidFOSS", tag: "validity", color: "green", icon: "validfoss",
+    question: "Can I rely on it, now and later?",
+    lines: ["Seven criteria for checkable code:", "sources, tests and a human", "who reviews AI changes."],
   },
 ];
 
