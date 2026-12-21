@@ -49,7 +49,7 @@ That's why Glass Box and ClearFOSS exist, and why jellyqda is built the way it i
 
 <sub>Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does.</sub>
 
-## Research software I maintain
+## 📑 Research software I maintain
 
 <a href="https://github.com/thedivingshellyfish/jellyqda">
   <picture>
