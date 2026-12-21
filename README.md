@@ -36,13 +36,13 @@ That's why Glass Box, ClearFOSS and ValidFOSS exist, and why jellyqda is built t
   <a href="https://thedivingshellyfish.github.io/glassbox/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glassbox-dark.svg?v=2">
-      <img src="assets/readme/glassbox-light.svg?v=2" width="32%" alt="…">
+      <img src="assets/readme/glassbox-light.svg?v=2" width="32%" alt="lass Box (transparency): Can I look inside? Eight criteria for open software built with AI: open code, public history and honest AI disclosure. Three levels: Maxim, Plus, Excellent.">
     </picture>
   </a>
   <a href="https://thedivingshellyfish.github.io/clearfoss/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/clearfoss-dark.svg?v=2">
-      <img src="assets/readme/clearfoss-light.svg?v=2" width="32%" alt="…">
+      <img src="assets/readme/clearfoss-light.svg?v=2" width="32%" alt="ClearFOSS (readability): Can I understand what I see? Eight criteria for readable code: guidelines, an AI system prompt and a repo check.">
     </picture>
   </a>
   <a href="https://thedivingshellyfish.github.io/validfoss/">
