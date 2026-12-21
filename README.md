@@ -35,14 +35,14 @@ That's why Glass Box, ClearFOSS and ValidFOSS exist, and why jellyqda is built t
 <p>
   <a href="https://thedivingshellyfish.github.io/glassbox/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glassbox-dark.svg">
-      <img src="assets/readme/glassbox-light.svg" width="32%" alt="Glass Box (transparency): Can I look inside? Open code, public history, honest AI disclosure. Three levels: Maxim, Plus, Excellent.">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/glassbox-dark.svg?v=2">
+      <img src="assets/readme/glassbox-light.svg?v=2" width="32%" alt="…">
     </picture>
   </a>
-  <a href="https://thedivingshellyfish.github.io/clearfoss/de/index.html">
+  <a href="https://thedivingshellyfish.github.io/clearfoss/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/clearfoss-dark.svg">
-      <img src="assets/readme/clearfoss-light.svg" width="32%" alt="ClearFOSS (readability): Can I understand what I see? Eight criteria for readable code in free software, usable as guidelines, as an AI system prompt and as a repo check.">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/clearfoss-dark.svg?v=2">
+      <img src="assets/readme/clearfoss-light.svg?v=2" width="32%" alt="…">
     </picture>
   </a>
   <a href="https://thedivingshellyfish.github.io/validfoss/">
