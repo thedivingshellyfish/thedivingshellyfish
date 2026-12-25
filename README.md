@@ -14,10 +14,10 @@
   <a href="mailto:jellyqda@systemli.org"><img src="assets/readme/social-email.svg" height="32" alt="Email: jellyqda@systemli.org"></a>
 </p>
 
-## 🧵 What I'm thinking about right now
+## 🧵 What I'm thinking about right now 
 
 > [!TIP]
-> **Software that belongs to people.**
+> **Software that belongs to people. <3**
 
 I care about the **commons (Allmende)**: things we build and maintain together. I work in **media education** and study **practical research**, so I keep asking: *who is this software actually for, and does it fit their real life?*
 
