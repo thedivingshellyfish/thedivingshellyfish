@@ -67,7 +67,7 @@ That's why Glass Box, ClearFOSS and ValidFOSS exist, and why jellyqda is built t
 <p align="center">
   ▶&nbsp;<a href="https://thedivingshellyfish.github.io/jellyqda-demo/"><b>Live demo</b></a> &nbsp;·&nbsp;
   📦&nbsp;<a href="https://thedivingshellyfish.r-universe.dev/jellyqda">r-universe</a> &nbsp;·&nbsp;
-  ⏳&nbsp;CRAN under review &nbsp;·&nbsp;
+  ⏳&nbsp;CRAN resubmission is prepared &nbsp;·&nbsp;
   🏷️&nbsp;<a href="https://doi.org/10.5281/zenodo.24657122">DOI</a> &nbsp;·&nbsp;
   🌐&nbsp;<a href="https://thedivingshellyfish.github.io/jellyqda/">Website (DE/EN)</a>
 </p>
