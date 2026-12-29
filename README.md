@@ -53,7 +53,7 @@ That's why Glass Box, ClearFOSS and ValidFOSS exist, and why jellyqda is built t
   </a>
 </p>
 
-<sub>Three sister projects, one question each about free software built with AI. Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a> · <a href="https://github.com/thedivingshellyfish/validfoss">validfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does.</sub>
+<sub>Three sister projects, one question each about free software built with AI. Source: <a href="https://github.com/thedivingshellyfish/glassbox">glassbox</a> · <a href="https://github.com/thedivingshellyfish/clearfoss">clearfoss</a> · <a href="https://github.com/thedivingshellyfish/validfoss">validfoss</a>. Glass Box includes a check that fails on purpose if a project claims more than it does (ToDO: DOIs are open)</sub>
 
 ## 📑 Research software I maintain
 
