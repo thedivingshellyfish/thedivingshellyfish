@@ -14,6 +14,8 @@
   <a href="mailto:jellyqda@systemli.org"><img src="assets/readme/social-email.svg" height="32" alt="Email: jellyqda@systemli.org"></a>
 </p>
 
+# Happy New Year 🌟🌈🎉
+
 ## 🧵 What I'm thinking about right now 
 
 > [!TIP]
